@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
 | [0383-ransom-note](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0412-fizz-buzz) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0022-generate-parentheses) |
+| [0257-binary-tree-paths](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -288,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -297,4 +301,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0145-binary-tree-postorder-traversal) |
+| [0257-binary-tree-paths](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
