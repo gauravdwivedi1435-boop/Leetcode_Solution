@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0279-perfect-squares](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0509-fibonacci-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0771-jewels-and-stones) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3498-reverse-degree-of-a-string](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0605-can-place-flowers) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1323-maximum-69-number](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1323-maximum-69-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2126-destroying-asteroids](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2126-destroying-asteroids) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Design
