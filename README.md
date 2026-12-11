@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0169-majority-element) |
+| [0455-assign-cookies](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0665-non-decreasing-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0665-non-decreasing-array) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0242-valid-anagram) |
+| [0455-assign-cookies](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [2126-destroying-asteroids](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2126-destroying-asteroids) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -230,12 +232,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
 | [0160-intersection-of-two-linked-lists](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
+| [0455-assign-cookies](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -269,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0409-longest-palindrome) |
+| [0455-assign-cookies](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0605-can-place-flowers) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1323-maximum-69-number](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1323-maximum-69-number) |
