@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0665-non-decreasing-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0665-non-decreasing-array) |
 | [0704-binary-search](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0739-daily-temperatures) |
 | [0896-monotonic-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0896-monotonic-array) |
 | [0912-sort-an-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0912-sort-an-array) |
 | [1019-next-greater-node-in-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1019-next-greater-node-in-linked-list) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0739-daily-temperatures) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0739-daily-temperatures) |
 | [1019-next-greater-node-in-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1019-next-greater-node-in-linked-list) |
 ## Heap (Priority Queue)
 |  |
