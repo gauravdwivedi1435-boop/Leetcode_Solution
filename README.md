@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2126-destroying-asteroids](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2126-destroying-asteroids) |
 | [2574-left-and-right-sum-differences](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2126-destroying-asteroids](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2126-destroying-asteroids) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0704-binary-search) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Combinatorics
 |  |
 | ------- |
@@ -252,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
