@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3894-traffic-signal-color) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Dynamic Programming
 |  |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3498-reverse-degree-of-a-string](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
