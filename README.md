@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0383-ransom-note) |
 | [0409-longest-palindrome](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0412-fizz-buzz) |
+| [0443-string-compression](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0443-string-compression) |
 | [0551-student-attendance-record-i](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0551-student-attendance-record-i) |
 | [0709-to-lower-case](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0771-jewels-and-stones) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0088-merge-sorted-array) |
 | [0160-intersection-of-two-linked-lists](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
+| [0443-string-compression](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0443-string-compression) |
 | [0455-assign-cookies](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauravdwivedi1435-boop/Leetcode_Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
